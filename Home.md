@@ -11,3 +11,9 @@ Developed by American software engineer &amp; instructor Robert C Martin (also k
 
 It was Michael Feathers (the author of &quot;Working Effectively with Legacy Code&quot;) who &quot;acronymized&quot; these principles to SOLID.
 
+**Benefits**
+
+- Easier to change
+- Easier to understand
+- More reusable
+- Easier to test
