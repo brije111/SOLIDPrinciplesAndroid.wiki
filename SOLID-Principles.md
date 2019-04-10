@@ -1,6 +1,3 @@
-# SOLID Principles Android
-
-
 SOLID is one of the most important acronyms in the world of Object Oriented Programming.
 
 The importance of SOLID comes from the fact that it is practically impossible to write a &quot;clean&quot; code if you don&#39;t know what distinguishes a &quot;clean&quot; code from a &quot;dirty&quot; one.
